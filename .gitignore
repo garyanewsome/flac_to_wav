@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large Audio Files (Safety mechanism to avoid pushing large test files)
+# You can remove these lines if you intend to push small sample audio files
+*.flac
+*.wav
+*.mp3
+*.m4a
